@@ -449,6 +449,10 @@ body {
   margin: 0;
 }
 
+.site-footer a {
+  color: inherit;
+}
+
 /* ========== RESPONSIVE ========== */
 @media (max-width: 768px) {
   .container {
